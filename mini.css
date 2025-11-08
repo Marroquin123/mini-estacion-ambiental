@@ -1,0 +1,186 @@
+
+:root {
+  --color-fondo: #eaf6f0;
+  --color-primario: #4caf50;
+  --color-secundario: #2e7d32;
+  --color-acento: #2196f3;
+  --color-texto: #1b1b1b;
+  --color-tarjeta: #ffffff;
+  --sombra: rgba(0, 0, 0, 0.1);
+}
+
+/* ===== General ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 100px auto 0;
+  padding: 20px;
+}
+
+/* ===== Navegación ===== */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: var(--color-secundario);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  z-index: 1000;
+}
+
+nav .logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #a5d6a7;
+}
+
+/* ===== Encabezado ===== */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 2rem;
+  color: var(--color-secundario);
+}
+
+.subtitle {
+  color: var(--color-acento);
+  font-size: 1rem;
+}
+
+/* ===== Secciones ===== */
+section {
+  margin-bottom: 50px;
+}
+
+h2 {
+  color: var(--color-secundario);
+  margin-bottom: 10px;
+}
+
+/* ===== Tarjetas ===== */
+.cards {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.card {
+  background: var(--color-tarjeta);
+  border-radius: 15px;
+  box-shadow: 0 4px 10px var(--sombra);
+  padding: 20px;
+  flex: 1 1 200px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px var(--sombra);
+}
+
+.valor {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.temperatura {
+  border-top: 6px solid #ff6b6b;
+}
+
+.humedad {
+  border-top: 6px solid #4dabf7;
+}
+
+/* ===== Tabla ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+  text-align: center;
+}
+
+th {
+  background-color: var(--color-primario);
+  color: white;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  color: var(--color-secundario);
+  padding: 20px;
+  font-size: 0.9rem;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav ul {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .valor {
+    font-size: 2rem;
+  }
+
+  table, th, td {
+    font-size: 0.9rem;
+  }
+}
